@@ -22,7 +22,7 @@
 
 **実行方法:**
 ```bash
-cd /Users/majimadaisuke/Downloads/MLModel
+cd /path/to/MLModel
 swift run ImageClassificationDemo
 ```
 
@@ -201,14 +201,14 @@ class ImageClassifierViewController: UIViewController {
 ```swift
 // Package.swift
 dependencies: [
-    .package(path: "/Users/majimadaisuke/Downloads/MLModel")
+    .package(path: "/path/to/MLModel")
 ]
 ```
 
 #### Xcode
 
 1. File > Add Packages...
-2. ローカルパッケージとして `/Users/majimadaisuke/Downloads/MLModel` を追加
+2. ローカルパッケージとして `/path/to/MLModel` を追加
 
 ## 📝 利用可能なモデル
 
