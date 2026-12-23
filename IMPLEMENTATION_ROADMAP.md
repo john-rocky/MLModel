@@ -751,7 +751,7 @@ perf: Optimize batch processing in CoreMLEngine
 
 ## 次のステップ
 
-### 今すぐ実行すべきこと
+### 最初の手順
 
 1. **Package.swiftを作成する**
    ```bash
@@ -760,7 +760,6 @@ perf: Optimize batch processing in CoreMLEngine
 
 2. **ディレクトリ構造を作成する**
    ```bash
-   # 実行スクリプトを提供可能
    ```
 
 3. **Phase 1のブランチを作成する**
